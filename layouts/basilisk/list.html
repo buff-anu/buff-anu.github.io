@@ -1,0 +1,25 @@
+{{ define "main" }}
+<main class="wrap page basilisk">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <p class="lede">{{ .Params.intro }}</p>
+  {{ with .Params.links }}<p class="area-links">{{ range . }}<a href="{{ .url | relURL }}">{{ .label }}</a>{{ end }}</p>{{ end }}
+  <nav class="jump" aria-label="Demonstrations">
+    {{ range .Params.demos }}<a href="#{{ .id }}">{{ .title }}</a>{{ end }}
+  </nav>
+
+  {{ range .Params.demos }}
+  <section class="area" id="{{ .id }}" aria-labelledby="{{ .id }}-h">
+    <h2 id="{{ .id }}-h">{{ .title }}</h2>
+    <div class="area-text">{{ .summary | markdownify }}</div>
+    <div class="videos">
+      {{ range .videos }}
+      <figure class="video">
+        <iframe src="https://drive.google.com/file/d/{{ .drive }}/preview" title="{{ .title }} (video)" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+        <figcaption><strong>{{ .title }}</strong>{{ with .caption }}{{ . }}{{ end }}</figcaption>
+      </figure>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+</main>
+{{ end }}

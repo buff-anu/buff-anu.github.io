@@ -231,3 +231,18 @@ h1 {
 @media (max-width: 52rem) {
   .area-body { grid-template-columns: 1fr; gap: 1.5rem; }
 }
+
+/* Basilisk demonstrations */
+.basilisk > .area-links { margin: 0 0 1.75rem; }
+.videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 2.5rem; margin-top: 1.5rem; }
+.video { margin: 0; }
+.video iframe {
+  display: block; width: 100%; aspect-ratio: 16 / 9;
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 8px;
+}
+.video figcaption { margin-top: .75rem; max-width: 62ch; }
+.video figcaption strong { display: block; font: 700 1rem/1.5 var(--display); }
+
+@media (max-width: 52rem) {
+  .videos { grid-template-columns: 1fr; }
+}
