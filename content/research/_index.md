@@ -29,7 +29,7 @@ areas:
       - "Reaction-wheel prognostics after faults, a finalist for the IEEE Reliability Society Industry Paper Award."
       - "Reproducible Basilisk simulation with Docker, and the Basilisk workshop I taught at the 2024 AAS GN&C Conference."
     links:
-      - { label: "Basilisk and Vizard demonstrations", url: "https://www.anubhavgupta.info/basilisk" }
+      - { label: "Basilisk and Vizard demonstrations", url: "/basilisk/" }
 
   - id: navigation
     tag: navigation

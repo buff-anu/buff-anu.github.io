@@ -40,7 +40,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
     linkText = "AbRuAn documentation"
     url = "https://abruan-documentation.readthedocs.io/en/develop/"
     altText = "Basilisk work"
-    altUrl = "https://www.anubhavgupta.info/basilisk"
+    altUrl = "/basilisk/"
   [[params.tracks]]
     title = "Books"
     text = "Testing of Transformers and Induction Machines, a practical guide to electrical machine testing, and World of Physics, a short introduction to physics for younger readers."
