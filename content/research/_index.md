@@ -17,7 +17,7 @@ areas:
       - "AbRuAn, a framework for electromagnetic-wave propagation through planetary atmospheres and hypersonic plasmas, linking shock-layer models to optical sensing and communication performance."
       - "Reduced-order longitudinal controllability for low-lift re-entry, using line-of-sight landing error."
     links:
-      - { label: "AbRuAn documentation", url: "https://abruan-documentation.readthedocs.io/en/develop/" }
+      - { label: "AbRuAn documentation", url: "https://abruan.abruanspace.com/" }
 
   - id: gnc
     tag: gnc

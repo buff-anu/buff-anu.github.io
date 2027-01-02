@@ -13,7 +13,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   weight = 20
 [[menus.main]]
   name = "AbRuAn"
-  url = "https://abruan-documentation.readthedocs.io/en/develop/"
+  url = "https://abruan.abruanspace.com/"
   weight = 40
 
 [params]
@@ -38,7 +38,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
     title = "Software"
     text = "AbRuAn, a Python framework for spacecraft simulation, and Docker-based workflows that make Basilisk simulations reproducible."
     linkText = "AbRuAn documentation"
-    url = "https://abruan-documentation.readthedocs.io/en/develop/"
+    url = "https://abruan.abruanspace.com/"
     altText = "Basilisk work"
     altUrl = "/basilisk/"
   [[params.tracks]]
